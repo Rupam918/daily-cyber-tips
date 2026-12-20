@@ -1,0 +1,30 @@
+Enable multi-factor authentication everywhere; prefer authenticator apps or hardware keys over SMS.
+Never reuse passwords; use a password manager to generate unique ones.
+Prevent SQL injection by using parameterized queries, never string concatenation.
+Prevent XSS by escaping output and setting a strict Content-Security-Policy header.
+Hash passwords with bcrypt or Argon2, never plain MD5 or SHA-1.
+Never commit secrets to Git; use environment variables and secret scanners.
+Apply the principle of least privilege: give users only the access they need.
+Follow the 3-2-1 backup rule: 3 copies, 2 media types, 1 offsite or offline.
+Check the sender's actual email domain, not just the display name, to spot phishing.
+Use anti-CSRF tokens and SameSite cookies to block cross-site request forgery.
+Always validate input on the server side; client-side checks can be bypassed.
+Rate-limit login endpoints to slow down brute-force attacks.
+Use HTTPS everywhere and enable HSTS so browsers never fall back to HTTP.
+Keep systems patched; most breaches exploit vulnerabilities that already have fixes.
+Use SSH keys instead of passwords and disable root login over SSH.
+Defense in depth: layer multiple controls so one failure does not mean a breach.
+Zero Trust means never trust and always verify, even inside the network.
+The OWASP Top 10 is the standard baseline list of critical web application risks.
+CVE is the ID for a known vulnerability; CVSS is the score for its severity.
+Incident response phases: preparation, detection, containment, eradication, recovery, lessons learned.
+Verify unusual requests (like payment changes) through a second channel to beat social engineering.
+Use a VPN on public Wi-Fi to protect traffic from interception.
+Enable Dependabot to get alerts for vulnerable dependencies.
+Encrypt sensitive data both at rest and in transit.
+Disable unused ports and services to reduce your attack surface.
+MITRE ATT&CK is a knowledge base of real-world attacker tactics and techniques.
+Log and monitor failed logins; sudden spikes often signal an attack in progress.
+Only scan or test systems you own or have written permission to test.
+Set security headers like X-Content-Type-Options and X-Frame-Options on web apps.
+Keep offline backups to recover from ransomware without paying.
