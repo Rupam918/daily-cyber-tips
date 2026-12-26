@@ -8,3 +8,4 @@
 | 2026-12-23 | Only scan or test systems you own or have written permission to test. |
 | 2026-12-24 | Set security headers like X-Content-Type-Options and X-Frame-Options on web apps. |
 | 2026-12-25 | Keep offline backups to recover from ransomware without paying. |
+| 2026-12-26 | Enable multi-factor authentication everywhere; prefer authenticator apps or hardware keys over SMS. |
