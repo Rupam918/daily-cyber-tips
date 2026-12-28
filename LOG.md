@@ -10,3 +10,4 @@
 | 2026-12-25 | Keep offline backups to recover from ransomware without paying. |
 | 2026-12-26 | Enable multi-factor authentication everywhere; prefer authenticator apps or hardware keys over SMS. |
 | 2026-12-27 | Never reuse passwords; use a password manager to generate unique ones. |
+| 2026-12-28 | Prevent SQL injection by using parameterized queries, never string concatenation. |
