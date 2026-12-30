@@ -12,3 +12,4 @@
 | 2026-12-27 | Never reuse passwords; use a password manager to generate unique ones. |
 | 2026-12-28 | Prevent SQL injection by using parameterized queries, never string concatenation. |
 | 2026-12-29 | Prevent XSS by escaping output and setting a strict Content-Security-Policy header. |
+| 2026-12-30 | Hash passwords with bcrypt or Argon2, never plain MD5 or SHA-1. |
