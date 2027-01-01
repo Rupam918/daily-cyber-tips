@@ -14,3 +14,4 @@
 | 2026-12-29 | Prevent XSS by escaping output and setting a strict Content-Security-Policy header. |
 | 2026-12-30 | Hash passwords with bcrypt or Argon2, never plain MD5 or SHA-1. |
 | 2026-12-31 | Never commit secrets to Git; use environment variables and secret scanners. |
+| 2027-01-01 | Never reuse passwords; use a password manager to generate unique ones. |
