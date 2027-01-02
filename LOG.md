@@ -15,3 +15,4 @@
 | 2026-12-30 | Hash passwords with bcrypt or Argon2, never plain MD5 or SHA-1. |
 | 2026-12-31 | Never commit secrets to Git; use environment variables and secret scanners. |
 | 2027-01-01 | Never reuse passwords; use a password manager to generate unique ones. |
+| 2027-01-02 | Prevent SQL injection by using parameterized queries, never string concatenation. |
